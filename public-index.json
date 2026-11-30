@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-23T19:10:45.826922+00:00",
+  "updated": "2026-11-30T20:07:56.988155+00:00",
   "language": "en",
-  "article_count": 352,
+  "article_count": 418,
   "journals_tracked": {
     "N Engl J Med": "0028-4793",
     "Lancet": "0140-6736",
@@ -87,6 +87,2245 @@
     }
   ],
   "articles": [
+    {
+      "pmid": "43110492",
+      "title": "Factors associated with interval breast cancer in screened populations: a systematic review.",
+      "journal": "Breast",
+      "pub_date": "2026 Nov 19",
+      "authors": [
+        "Baker J",
+        "Noguchi N",
+        "Marinovich ML",
+        "Sprague BL",
+        "Bell K",
+        "Houssami N"
+      ],
+      "author_count": 6,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110492/",
+      "doi": "10.1016/j.breast.2026.104970",
+      "mesh_terms": [],
+      "relevance_score": 2,
+      "category": "Clinical research",
+      "category_key": "clinical",
+      "ki_jl_level": 1,
+      "why_relevant": "A systematic review of epidemiological and clinical risk factors for interval breast cancer in screening (density, HRT, family history); it has no pathology, biomarker, AI or tumor-biology component, so it is only marginally related to the group's focus.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "pmid": "43108227",
+      "title": "Benchmarking of pathology foundation models for assessing HER2 amplification and CEP17 polysomy in breast cancer.",
+      "journal": "NPJ Breast Cancer",
+      "pub_date": "2026 Aug 18",
+      "authors": [
+        "Lv Q",
+        "Yu X",
+        "Wang T",
+        "Ding W",
+        "Gao Y",
+        "Mou T"
+      ],
+      "author_count": 6,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108227/",
+      "doi": "10.1038/s41523-026-01036-6",
+      "mesh_terms": [],
+      "relevance_score": 5,
+      "category": "Digital pathology & AI",
+      "category_key": "digital_pathology",
+      "ki_jl_level": 1,
+      "why_relevant": "A multi-cohort benchmark of 12 pathology foundation models (2393 WSIs) for predicting HER2 amplification and CEP17 polysomy from H&E in equivocal IHC 2+ cases directly matches the group's focus on clinical-grade AI for H&E, HER2 assessment, and cost-effective diagnostics, and offers a reference for comparison.",
+      "deep_analysis": {
+        "central_finding": "Pathology foundation model features generally outperformed ImageNet-pretrained features for predicting FISH-defined HER2 amplification in equivocal IHC 2+ breast cancer from H&E, with CLAM classifiers using H-optimus-1 and UNI2-H reaching AUC >0.80 versus ~0.60 for ResNet-50, and CEP17 polysomy being predictable from H&E (AUC 0.756).",
+        "design_and_data": "Benchmark of 14 feature encoders (12 pathology foundation models plus baselines) with CLAM-based classifiers on 2393 H&E whole-slide images from four cohorts, targeting FISH status in equivocal cases and CEP17 polysomy.",
+        "limitation": "The abstract does not describe external or prospective validation or the sizes of the equivocal and CEP17 polysomy subsets. The AUC of 0.756 for CEP17 polysomy and AUCs of about 0.80 for equivocal cases are only moderate, and the reported gains are not tested against a clinical reference standard."
+      },
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals",
+        "computational_pathology",
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43108129",
+      "title": "Hepatic stellate cell activation in the postpartum liver is consistent with pre-metastatic niche establishment.",
+      "journal": "NPJ Breast Cancer",
+      "pub_date": "2026 Aug 15",
+      "authors": [
+        "Ozaki MK",
+        "Chen C",
+        "Duran Cete H",
+        "Bernhardt SM",
+        "Zareyna R",
+        "Baris A"
+      ],
+      "author_count": 11,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108129/",
+      "doi": "10.1038/s41523-026-01026-8",
+      "mesh_terms": [],
+      "relevance_score": 2,
+      "category": "Tumor heterogeneity & metastasis",
+      "category_key": "heterogeneity",
+      "ki_jl_level": 1,
+      "why_relevant": "A murine study of postpartum liver pre-metastatic niche formation (hepatic stellate cell activation, scRNAseq) that touches on metastatic biology, but it uses mouse models only, with no patient material, pathology/AI component or link to treatment response.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43108107",
+      "title": "B7-H4‒directed antibody-drug conjugate AZD8205 (puxitatug samrotecan) in patients with advanced/metastatic solid tumors: the Phase 1/2a (BLUESTAR), first-in-human study.",
+      "journal": "Nat Commun",
+      "pub_date": "2026 Oct 30",
+      "authors": [
+        "Meric-Bernstam F",
+        "Naito Y",
+        "Gaillard S",
+        "Shimoi T",
+        "Chung V",
+        "Davis AA"
+      ],
+      "author_count": 19,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108107/",
+      "doi": "10.1038/s41467-026-78925-8",
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Middle Aged",
+        "Aged",
+        "Immunoconjugates*",
+        "Adult",
+        "Male",
+        "Neoplasms*",
+        "Maximum Tolerated Dose",
+        "Antineoplastic Agents*",
+        "Aged, 80 and over",
+        "Breast Neoplasms"
+      ],
+      "relevance_score": 3,
+      "category": "Clinical research",
+      "category_key": "clinical",
+      "ki_jl_level": 3,
+      "why_relevant": "A first-in-human phase 1/2a trial of a B7-H4-directed ADC in B7-H4-positive solid tumors including breast cancer, with some translational payload/target-dependent DNA damage data; it is adjacent to the group's interest in ADC response and target expression as a biomarker, but it is mainly a pan-tumor safety/dose-finding study with few breast patients.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Clinical Trial, Phase I",
+        "Clinical Trial, Phase II",
+        "Multicenter Study"
+      ]
+    },
+    {
+      "pmid": "43108087",
+      "title": "Artificial intelligence-enabled analysis of electron micrographs to assess mitochondrial morphology in triple-negative breast cancer.",
+      "journal": "NPJ Breast Cancer",
+      "pub_date": "2026 Aug 17",
+      "authors": [
+        "Arriojas A",
+        "Baek LM",
+        "Berner MJ",
+        "Wang J",
+        "Duraisingh J",
+        "Zhurkevich A"
+      ],
+      "author_count": 12,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108087/",
+      "doi": "10.1038/s41523-026-01019-7",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Digital pathology & AI",
+      "category_key": "digital_pathology",
+      "ki_jl_level": 1,
+      "why_relevant": "A U-Net model for ultrastructural analysis of TEM images from TNBC PDX models and cell cultures, with chemotherapy-induced changes, within-sample heterogeneity and primary-metastasis differences in mitochondrial morphology. It touches AI imaging, PDX models and heterogeneity, but it works on electron micrographs rather than H&E whole-slide images and has no clinical-grade pathology angle, so it is adjacent background.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals",
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43106594",
+      "title": "A 10-year breast cancer risk model based on image-data mediates modifiable risk factors of breast cancer.",
+      "journal": "NPJ Breast Cancer",
+      "pub_date": "2026 Nov 28",
+      "authors": [
+        "Eriksson M",
+        "Czene K",
+        "Hall P",
+        "Antoniou A"
+      ],
+      "author_count": 4,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106594/",
+      "doi": "10.1038/s41523-026-01083-z",
+      "mesh_terms": [],
+      "relevance_score": 2,
+      "category": "Clinical research",
+      "category_key": "clinical",
+      "ki_jl_level": 1,
+      "why_relevant": "This is an AI risk model on mammography images (Swedish case-cohort, likely KARMA) used in causal mediation of epidemiological risk factors. It does not involve histopathology, tumor biology, or treatment response, so it is only loosely related to the group's AI-pathology focus.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43104250",
+      "title": "The implication of histological patterns in residual disease after neoadjuvant therapy for breast cancer.",
+      "journal": "Histopathology",
+      "pub_date": "2026 Nov 27",
+      "authors": [
+        "Li Q",
+        "Ni YB",
+        "Lacambra M",
+        "Chan R",
+        "Fu ME",
+        "Mak KF"
+      ],
+      "author_count": 9,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104250/",
+      "doi": "10.1111/his.70320",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Treatment resistance & response prediction",
+      "category_key": "resistance",
+      "ki_jl_level": 1,
+      "why_relevant": "A morphology-based pathology study of residual disease after neoadjuvant chemotherapy (n=352) linking histological patterns to receptor subtype, Ki67, sTIL and DFS. It touches neoadjuvant response prediction and could be a target for AI-based pattern quantification, but it relies on manual assessment, is a single-centre retrospective study, and its multivariate result is only borderline (P=0.053).",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43102319",
+      "title": "Night-shift work and risk of breast cancer in 55,250 female nurses: results from the prospective Nightingale cohort study.",
+      "journal": "J Natl Cancer Inst",
+      "pub_date": "2026 Nov 27",
+      "authors": [
+        "Shokouhi M",
+        "Berentzen NE",
+        "Vermeulen RCH",
+        "Vlaanderen JJ",
+        "Kromhout H",
+        "Pijpe A"
+      ],
+      "author_count": 10,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43102319/",
+      "doi": "10.1093/jnci/djag444",
+      "mesh_terms": [],
+      "relevance_score": 1,
+      "category": "Clinical research",
+      "category_key": "clinical",
+      "ki_jl_level": 2,
+      "why_relevant": "A large prospective epidemiology study of night-shift work and breast cancer incidence with no pathology, biomarker, AI, heterogeneity, resistance or model component, so it only touches breast cancer in general and not the group's research.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43099169",
+      "title": "Assessing PTEN loss in hormone receptor-positive/HER2-negative advanced breast cancer: molecular pathology and therapeutic implications.",
+      "journal": "Virchows Arch",
+      "pub_date": "2026 Nov 27",
+      "authors": [
+        "Santoro A",
+        "Rossi SM",
+        "d'Amati A",
+        "D'Alessandris N",
+        "Padial-Urtueta B",
+        "Addante F"
+      ],
+      "author_count": 17,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43099169/",
+      "doi": "10.1007/s00428-026-04798-3",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Biomarkers & molecular diagnostics",
+      "category_key": "biomarkers",
+      "ki_jl_level": 1,
+      "why_relevant": "A review of PTEN loss assessment by IHC, NGS and ctDNA in HR+/HER2- advanced breast cancer, covering assay standardisation, discordance and PI3K/AKT-related endocrine resistance. It sits next to the group's biomarker and resistance interests, but it is a narrative review without new data and has no AI or model component.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "pmid": "43099099",
+      "title": "Role of tumor-infiltrating lymphocytes in early-stage triple-negative breast cancer treated with KEYNOTE-522 in real-world setting.",
+      "journal": "NPJ Breast Cancer",
+      "pub_date": "2026 Aug 14",
+      "authors": [
+        "Colombo Bonadio R",
+        "Cavalcanti Balint F",
+        "Waisberg F",
+        "Silva de Souza Z",
+        "de Jesus Barros Gomes N",
+        "Dal Ponte Ferreira R"
+      ],
+      "author_count": 34,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43099099/",
+      "doi": "10.1038/s41523-026-01031-x",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Biomarkers & molecular diagnostics",
+      "category_key": "biomarkers",
+      "ki_jl_level": 1,
+      "why_relevant": "A real-world cohort of 248 patients shows that baseline stromal TILs and Ki-67 predict pCR to KEYNOTE-522 in TNBC, which fits the group's interest in treatment-response biomarkers beyond routine IHC. However, the TILs were scored manually with no AI or digital pathology component, and the survival data are immature and non-significant, so it is useful background rather than core work.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43099048",
+      "title": "Tumor-directed therapy in HR+ Breast Cancer oligoprogression to mutant selective PI3K-alpha inhibitor plus fulvestrant.",
+      "journal": "NPJ Breast Cancer",
+      "pub_date": "2026 Aug 13",
+      "authors": [
+        "Okuma HS",
+        "Ellis H",
+        "Zografos E",
+        "Kehlmann A",
+        "Lau K",
+        "Pappas L"
+      ],
+      "author_count": 9,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43099048/",
+      "doi": "10.1038/s41523-026-00951-y",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Treatment resistance & response prediction",
+      "category_key": "resistance",
+      "ki_jl_level": 1,
+      "why_relevant": "A small case series that uses tissue and ctDNA to identify acquired resistance mechanisms to the PI3Kα inhibitor RLY-2608 in HR+ metastatic breast cancer, which touches on the group's interest in endocrine-therapy resistance and lesion-level heterogeneity. The very small sample size and its clinical-management focus limit its usefulness to the group.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43099045",
+      "title": "Single-cell decoding of breast cancer organotropism: ecosystem mapping for precision therapy.",
+      "journal": "NPJ Breast Cancer",
+      "pub_date": "2026 Aug 15",
+      "authors": [
+        "Dong MQ",
+        "Li BQ",
+        "Zhao FY",
+        "Wang HQ",
+        "Zhang N"
+      ],
+      "author_count": 5,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43099045/",
+      "doi": "10.1038/s41523-026-01027-7",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Tumor heterogeneity & metastasis",
+      "category_key": "heterogeneity",
+      "ki_jl_level": 1,
+      "why_relevant": "This review of single-cell and spatial multi-omics in breast cancer organotropism and metastatic ecosystems is topically close to the group's interest in tumor-metastatic heterogeneity and drug response, but it is a synthesis with no new data or validation, and published in a level 1 journal.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "pmid": "43098166",
+      "title": "UK AI breast cancer screening trial.",
+      "journal": "Lancet Oncol",
+      "pub_date": "2026 Nov 26",
+      "authors": [
+        "Kirby T"
+      ],
+      "author_count": 1,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098166/",
+      "doi": "10.1016/S1470-2045(26)00661-3",
+      "mesh_terms": [],
+      "relevance_score": 2,
+      "category": "Clinical research",
+      "category_key": "clinical",
+      "ki_jl_level": 3,
+      "why_relevant": "This is a short news-type item without an abstract on an AI breast cancer screening trial; it involves AI in mammography screening rather than histopathology, biomarkers or tumor biology, so it is only loosely related to the group's AI pathology focus.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43098141",
+      "title": "Izalontamab brengitecan in metastatic breast cancer: is innovation all innovative?",
+      "journal": "Lancet",
+      "pub_date": "2026 Nov 28",
+      "authors": [
+        "de Vries EGE",
+        "Pe M",
+        "Trapani D"
+      ],
+      "author_count": 3,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098141/",
+      "doi": "10.1016/S0140-6736(26)02160-4",
+      "mesh_terms": [],
+      "relevance_score": 2,
+      "category": "Clinical research",
+      "category_key": "clinical",
+      "ki_jl_level": 3,
+      "why_relevant": "A Lancet commentary with no abstract on the EGFR×HER3 bispecific ADC izalontamab brengitecan in metastatic breast cancer; it touches ADC therapy and possible resistance or biomarker questions, but as a short comment it offers little for the group's pathology, heterogeneity or model work.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43097960",
+      "title": "Effectiveness of a complex intervention on distress and health-related quality of life in breast cancer patients: The ReScreen randomized controlled trial.",
+      "journal": "Breast",
+      "pub_date": "2026 Nov 25",
+      "authors": [
+        "Velickovic K",
+        "Rydén L",
+        "Olsson Möller U",
+        "Bendahl PO",
+        "Malmström M"
+      ],
+      "author_count": 5,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43097960/",
+      "doi": "10.1016/j.breast.2026.104975",
+      "mesh_terms": [],
+      "relevance_score": 1,
+      "category": "Clinical research",
+      "category_key": "clinical",
+      "ki_jl_level": 1,
+      "why_relevant": "A nurse-led psychosocial rehabilitation RCT on distress and quality of life in breast cancer survivors with no pathology, biomarker, heterogeneity, resistance or model component, so it falls outside the group's research areas.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43097611",
+      "title": "AI-based digital pathology defines spatial border ecosystems in triple-negative breast cancer.",
+      "journal": "Science",
+      "pub_date": "2026 Nov 26",
+      "authors": [
+        "Zhang H",
+        "Yang F",
+        "Tian P",
+        "Wang H",
+        "Xu Y",
+        "Zhu XH"
+      ],
+      "author_count": 11,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43097611/",
+      "doi": "10.1126/science.aei6252",
+      "mesh_terms": [],
+      "relevance_score": 5,
+      "category": "Digital pathology & AI",
+      "category_key": "digital_pathology",
+      "ki_jl_level": 3,
+      "why_relevant": "A Science study that uses AI on H&E digital pathology together with spatial multi-omics to define prognostic tumor-border ecosystems in TNBC, with functional targeting of an FLT1+ niche. It fits the group's core interests in AI pathology, spatial heterogeneity and mechanism-based risk assessment beyond routine IHC.",
+      "deep_analysis": {
+        "central_finding": "AI-based digital pathology of H&E slides identified five tumor-border ecosystems in TNBC, three of them prognostic: immune-infiltrated borders with a triadic immune niche linked to favorable outcome and immunotherapy sensitivity, tumor-stroma borders with a MIF+ fibroblast exclusion niche that blocks immune infiltration and suppresses T cells and predicts poor prognosis, and tumor-adipose borders with an FLT1+ endothelial niche that promotes hypoxia, vascular leakage and dissemination, and whose targeting inhibited tumor progression.",
+        "design_and_data": "The study combined AI-based digital pathology with spatial multi-omics to resolve the niches, molecular mechanisms and clinical relevance of the border ecosystems, with functional targeting of the FLT1+ niche; the abstract does not report cohort sizes, sample numbers or validation cohorts.",
+        "limitation": "The abstract does not state the size or independence of the patient cohorts or the validation strategy, and it describes the resource only as one that 'might' enable border-directed therapy, so the generalizability and the clinical and causal strength of the niche findings (beyond the FLT1+ targeting experiment) cannot be judged from it."
+      },
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals",
+        "computational_pathology",
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43097238",
+      "title": "Sleep disturbance, pain, anxiety, distress, fatigue, and functional impairment in patients with breast cancer.",
+      "journal": "Breast Cancer Res Treat",
+      "pub_date": "2026 Nov 26",
+      "authors": [
+        "Ruddy KJ",
+        "Grzegorczyk V",
+        "Pachman DR",
+        "Mitchell SA",
+        "Black DM",
+        "Smith AW"
+      ],
+      "author_count": 11,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43097238/",
+      "doi": "10.1007/s10549-026-08130-0",
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Breast Neoplasms*",
+        "Sleep Wake Disorders*",
+        "Fatigue*",
+        "Anxiety*",
+        "Middle Aged",
+        "Symptom Burden",
+        "Aged",
+        "Adult",
+        "Quality of Life",
+        "Pain*",
+        "Surveys and Questionnaires",
+        "Stress, Psychological*"
+      ],
+      "relevance_score": 1,
+      "category": "Clinical research",
+      "category_key": "clinical",
+      "ki_jl_level": 1,
+      "why_relevant": "A large symptom-burden and quality-of-life survey study in breast cancer patients with no pathology, biomarker, heterogeneity, resistance or patient-derived model component, so it is essentially outside the group's research focus.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43097223",
+      "title": "Long-term oncological outcomes, late side effects, and cosmesis of partial-breast versus whole-breast irradiation for early-stage breast cancer: a systematic review and meta-analysis of randomised controlled trials.",
+      "journal": "Breast Cancer Res Treat",
+      "pub_date": "2026 Nov 26",
+      "authors": [
+        "Zhang B",
+        "Kagan S",
+        "Caini S",
+        "Kaidar-Person O",
+        "Choi JI",
+        "Corbin KS"
+      ],
+      "author_count": 17,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43097223/",
+      "doi": "10.1007/s10549-026-08136-8",
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Breast Neoplasms*",
+        "Randomized Controlled Trials as Topic",
+        "Treatment Outcome",
+        "Neoplasm Recurrence, Local",
+        "Neoplasm Staging",
+        "Mastectomy, Segmental",
+        "Radiotherapy, Adjuvant"
+      ],
+      "relevance_score": 1,
+      "category": "Clinical research",
+      "category_key": "clinical",
+      "ki_jl_level": 1,
+      "why_relevant": "A meta-analysis of radiotherapy trials (partial vs whole-breast irradiation) with no pathology, biomarker, heterogeneity, resistance or model component, so it is only marginally related to the group's research.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ]
+    },
+    {
+      "pmid": "43086304",
+      "title": "Beyond a single disease: review of rare histological subtypes of triple-negative breast cancer with implications for prognosis and treatment.",
+      "journal": "NPJ Breast Cancer",
+      "pub_date": "2026 Aug 12",
+      "authors": [
+        "Gouveia MC",
+        "Bonadio RC",
+        "Barroso-Sousa R",
+        "Miranda DLP",
+        "Pessoa BMS",
+        "Rathi KK"
+      ],
+      "author_count": 10,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43086304/",
+      "doi": "10.1038/s41523-026-01018-8",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Biomarkers & molecular diagnostics",
+      "category_key": "biomarkers",
+      "ki_jl_level": 1,
+      "why_relevant": "A review linking rare TNBC histological subtypes to their molecular drivers, immune microenvironment and prognosis is useful background for the group's work on histology-based risk stratification and tumor heterogeneity, but it presents no new data or methods.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "pmid": "43086288",
+      "title": "Quantitative and qualitative patient-reported analysis of misdiagnosis and/or late diagnosis of metastatic lobular cancer.",
+      "journal": "NPJ Breast Cancer",
+      "pub_date": "2026 Aug 12",
+      "authors": [
+        "Cody ME",
+        "Chang HR",
+        "Foldi J",
+        "Jankowitz RC",
+        "Balic M",
+        "Cushing T"
+      ],
+      "author_count": 17,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43086288/",
+      "doi": "10.1038/s41523-026-01029-5",
+      "mesh_terms": [],
+      "relevance_score": 2,
+      "category": "Clinical research",
+      "category_key": "clinical",
+      "ki_jl_level": 1,
+      "why_relevant": "A patient-reported survey on delayed diagnosis and misdiagnosis of metastatic lobular cancer has some link to metastatic ILC biology and diagnostic pathology, but it has no biomarker, AI or heterogeneity analysis and relies on self-reported data.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43086278",
+      "title": "QuTILs: open-source image-based infiltrating immune cell detection for research application.",
+      "journal": "NPJ Breast Cancer",
+      "pub_date": "2026 Aug 12",
+      "authors": [
+        "Vater M",
+        "Salgado R",
+        "Blige E",
+        "Lefebvre H",
+        "Strahan A",
+        "Gatti-Mays M"
+      ],
+      "author_count": 17,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43086278/",
+      "doi": "10.1038/s41523-026-01021-z",
+      "mesh_terms": [],
+      "relevance_score": 4,
+      "category": "Digital pathology & AI",
+      "category_key": "digital_pathology",
+      "ki_jl_level": 1,
+      "why_relevant": "An open-source, QuPath-based AI tool that quantifies sTILs on H&E slides and is validated for prognosis in two phase III TNBC trials (n=462), which is directly relevant to the group's H&E image analysis and risk assessment work, though the method is a simple MLP and not a deep learning or foundation model.",
+      "deep_analysis": {
+        "central_finding": "QuTILs, an open-source QuPath-based multilayer perceptron workflow that runs on a standard computer, quantifies stromal TILs on digitized H&E slides, and higher TIL% was associated with reduced hazard in TNBC (HR 0.75, 95% CI 0.63-0.91 in CALGB 40502), an association that persisted in multivariable models and in CALGB 40603.",
+        "design_and_data": "The MLP was trained on open-source H&E images in QuPath and applied to H&E slides from two phase III TNBC trials, CALGB 40502 and CALGB 40603 (total n=462), using Cox proportional hazards models with CALGB 40603 as the validation cohort.",
+        "limitation": "The approach is a simple MLP-based classifier validated only on two TNBC trial cohorts (n=462), and the abstract reports no comparison against manual pathologist sTIL scoring or other computational TIL methods, so its accuracy and generalizability beyond these cohorts are not established."
+      },
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43086277",
+      "title": "Differential response and survival across rare histologic subtypes of triple-negative breast cancer following neoadjuvant chemo-immunotherapy.",
+      "journal": "NPJ Breast Cancer",
+      "pub_date": "2026 Aug 12",
+      "authors": [
+        "Barroso-Sousa R",
+        "Gouveia MC",
+        "Varela M",
+        "Nunes NCC",
+        "Testa L",
+        "Tavares MC"
+      ],
+      "author_count": 33,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43086277/",
+      "doi": "10.1038/s41523-026-01023-x",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Treatment resistance & response prediction",
+      "category_key": "resistance",
+      "ki_jl_level": 1,
+      "why_relevant": "A real-world cohort of 823 patients shows histology-dependent response to neoadjuvant chemo-immunotherapy (metaplastic carcinoma resistant, triple-negative lobular with poorer EFS despite pCR), which bears on treatment-response prediction and tumor heterogeneity but has no molecular or digital pathology analysis and few patients in the rare subtypes.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43086263",
+      "title": "Prospective assessment of a quantitative immunofluorescent assay to measure HER2 and TROP2 concentrations on a single tissue biopsy slide.",
+      "journal": "NPJ Breast Cancer",
+      "pub_date": "2026 Aug 12",
+      "authors": [
+        "Chan NNN",
+        "Benanto J",
+        "Scott L",
+        "He M",
+        "Jack Robbins C",
+        "Liebler DC"
+      ],
+      "author_count": 8,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43086263/",
+      "doi": "10.1038/s41523-026-01034-8",
+      "mesh_terms": [],
+      "relevance_score": 4,
+      "category": "Biomarkers & molecular diagnostics",
+      "category_key": "biomarkers",
+      "ki_jl_level": 1,
+      "why_relevant": "Quantitative multiplex immunofluorescence measuring HER2 and TROP2 in attomoles/mm2 on a single biopsy slide goes beyond semi-quantitative IHC, addressing HER2-low/ADC target assessment and treatment prediction; it is a prospective 160-case cohort but has no drug response data yet.",
+      "deep_analysis": {
+        "central_finding": "The Troplex quantitative immunofluorescence assay measured HER2 and TROP2 concentrations (amol/mm²) on a single breast biopsy slide, detecting HER2 above the limit of detection in 98% (157/160) of cases and showing no correlation between HER2 and TROP2 levels (Pearson r = 0.017, P = 0.8).",
+        "design_and_data": "Prospective assessment of 160 breast cancer core biopsies from Yale Pathology Labs (2023–2024), with the assay showing linear ranges of 556–21,966 amol/mm² for TROP2 and 105–7184 amol/mm² for HER2.",
+        "limitation": "No ADC treatment response data are available yet, so the assay's ability to predict drug benefit is untested and the study is only a proof of concept from a single institution."
+      },
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43085660",
+      "title": "Early breast cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up.",
+      "journal": "Ann Oncol",
+      "pub_date": "2026 Nov 25",
+      "authors": [
+        "Trapani D",
+        "Brunt AM",
+        "Dawood S",
+        "Dent R",
+        "Gnant M",
+        "Kim SB"
+      ],
+      "author_count": 15,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085660/",
+      "doi": "10.1016/j.annonc.2026.11.003",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Clinical research",
+      "category_key": "clinical",
+      "ki_jl_level": 3,
+      "why_relevant": "The ESMO early breast cancer guideline is a high-level reference that covers biomarker assessment (ER/PR/HER2/Ki67, gene-expression assays) and treatment algorithms, which makes it useful background for the group's work. It reports no new data and has no abstract, so it is not directly relevant to AI pathology, heterogeneity, resistance mechanisms or patient-derived models.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "pmid": "43085346",
+      "title": "Patient-derived organoids identify PI3K-AKT signaling as a therapeutic target in sacituzumab govitecan-resistant triple-negative breast cancer.",
+      "journal": "Cell Rep Med",
+      "pub_date": "2026 Nov 25",
+      "authors": [
+        "Liu F",
+        "Wang R",
+        "Wu N",
+        "Gong Y",
+        "Sun J",
+        "Zhang Y"
+      ],
+      "author_count": 22,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085346/",
+      "doi": "10.1016/j.xcrm.2026.103187",
+      "mesh_terms": [],
+      "relevance_score": 5,
+      "category": "Patient-derived tumor models",
+      "category_key": "models",
+      "ki_jl_level": 2,
+      "why_relevant": "A PDO biobank is used to show that ex vivo sacituzumab govitecan sensitivity predicts patient outcome. Multi-omics of resistant organoids identifies a plastic PI3K-AKT-enriched subpopulation, and in preclinical models alpelisib resensitizes tumors, which fits the group's focus on patient-derived models, ADC resistance mechanisms and heterogeneity in relation to drug response.",
+      "deep_analysis": {
+        "central_finding": "Ex vivo sacituzumab govitecan sensitivity of TNBC patient-derived organoids predicts patient outcome, and SG-resistant organoids contain a transcriptionally plastic epithelial subpopulation enriched for PI3K-AKT signaling that persists after treatment and drives resistance, which alpelisib can overcome in preclinical models.",
+        "design_and_data": "A TNBC patient-derived organoid biobank was used for SG drug-sensitivity testing correlated with patient outcomes, multi-omics profiling of SG-resistant versus sensitive PDOs, and preclinical in vivo/tumor models testing SG plus the PI3K inhibitor alpelisib for resensitization and survival (cohort sizes and validation cohorts not stated in the abstract).",
+        "limitation": "The abstract does not report the number of patients or PDOs, so the strength of the PDO-to-patient outcome association is unclear, and the resensitization evidence is limited to preclinical models without clinical validation of the PI3K-AKT mechanism."
+      },
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals",
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43085345",
+      "title": "Flavonoid-based covalent derivative targets AGK for triple-negative breast cancer therapy.",
+      "journal": "Cell Rep Med",
+      "pub_date": "2026 Nov 25",
+      "authors": [
+        "Hu H",
+        "Zhang Z",
+        "Ma L",
+        "Wang Y",
+        "Han Z",
+        "Li Y"
+      ],
+      "author_count": 20,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085345/",
+      "doi": "10.1016/j.xcrm.2026.103189",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Patient-derived tumor models",
+      "category_key": "models",
+      "ki_jl_level": 2,
+      "why_relevant": "A preclinical drug-discovery study that uses patient specimens and PDX models to validate AGK as a TNBC target; it touches the group's patient-derived model interest, but it has no pathology, AI or heterogeneity focus and says little about resistance mechanisms.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43084974",
+      "title": "Real-world use of adjuvant abemaciclib among eligible patients with high-risk hormone receptor-positive/HER2-negative early breast cancer.",
+      "journal": "Breast",
+      "pub_date": "2026 Nov 23",
+      "authors": [
+        "Corti C",
+        "Zhou N",
+        "Martin AR",
+        "Stever C",
+        "Parker T",
+        "Snow C"
+      ],
+      "author_count": 12,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43084974/",
+      "doi": "10.1016/j.breast.2026.104972",
+      "mesh_terms": [],
+      "relevance_score": 2,
+      "category": "Clinical research",
+      "category_key": "clinical",
+      "ki_jl_level": 1,
+      "why_relevant": "A small single-center retrospective real-world study of adjuvant abemaciclib uptake (n=129); its only link to the group's interests is the Ki67-based eligibility criterion that drove non-initiation, and it has no pathology, biomarker-development or resistance analysis.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43084822",
+      "title": "Pathologic Complete Response and Recurrence Rates After Neoadjuvant Systemic Therapy in Metaplastic Breast Cancer.",
+      "journal": "JCO Precis Oncol",
+      "pub_date": "2026 Nov",
+      "authors": [
+        "Demarest K",
+        "Jaber Chehayeb R",
+        "Jacob SL",
+        "Neitz A",
+        "White F",
+        "Bleiweiss I"
+      ],
+      "author_count": 14,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43084822/",
+      "doi": "10.1200/PO-26-00330",
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Pathologic Complete Response",
+        "Neoadjuvant Therapy*",
+        "Neoplasm Recurrence, Local*",
+        "Middle Aged",
+        "Adult",
+        "Aged",
+        "Triple Negative Breast Neoplasms*",
+        "Breast Neoplasms*",
+        "Immunotherapy"
+      ],
+      "relevance_score": 2,
+      "category": "Treatment resistance & response prediction",
+      "category_key": "resistance",
+      "ki_jl_level": 1,
+      "why_relevant": "This small single-institution retrospective cohort (n=85) of metaplastic breast cancer reports pCR and recurrence after neoadjuvant chemotherapy with or without immunotherapy, which touches on neoadjuvant response and resistance. However, it has no biomarker, pathology-AI or mechanistic component, and the follow-up is short and the validation limited.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43079633",
+      "title": "Multilevel determinants of physical activity in rural breast cancer survivors: a mixed-methods study.",
+      "journal": "Breast Cancer Res",
+      "pub_date": "2026 Sep 01",
+      "authors": [
+        "Murley B",
+        "Schmitz KH",
+        "Mama SK"
+      ],
+      "author_count": 3,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43079633/",
+      "doi": "10.1186/s13058-026-02382-w",
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Breast Neoplasms*",
+        "Exercise*",
+        "Middle Aged",
+        "Rural Population",
+        "Cancer Survivors*",
+        "Aged",
+        "Surveys and Questionnaires"
+      ],
+      "relevance_score": 1,
+      "category": "Clinical research",
+      "category_key": "clinical",
+      "ki_jl_level": 2,
+      "why_relevant": "A survey and interview study of physical activity determinants in rural breast cancer survivors with no pathology, biomarker, heterogeneity, resistance or model component, so it falls outside the group's research areas.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43079631",
+      "title": "A stable and interpretable radiomic model for predicting neoadjuvant chemotherapy response in HR+HER2- breast cancer.",
+      "journal": "Breast Cancer Res",
+      "pub_date": "2026 Sep 01",
+      "authors": [
+        "Sun S",
+        "Wang S",
+        "Bai Y",
+        "Ding J",
+        "Wang H",
+        "Zheng J"
+      ],
+      "author_count": 11,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43079631/",
+      "doi": "10.1186/s13058-026-02383-9",
+      "mesh_terms": [
+        "Radiomics",
+        "Humans",
+        "Female",
+        "Erb-b2 Receptor Tyrosine Kinases*",
+        "Breast Neoplasms*",
+        "Neoadjuvant Therapy",
+        "Retrospective Studies",
+        "Dynamic Contrast Enhanced Magnetic Resonance Imaging",
+        "Receptors, Progesterone",
+        "Receptors, Estrogen",
+        "Middle Aged",
+        "Magnetic Resonance Imaging",
+        "Treatment Outcome",
+        "Prognosis"
+      ],
+      "relevance_score": 3,
+      "category": "Treatment resistance & response prediction",
+      "category_key": "resistance",
+      "ki_jl_level": 2,
+      "why_relevant": "A multicenter MRI radiomics model for predicting neoadjuvant chemotherapy response in HR+/HER2- breast cancer, with external validation, spatial heterogeneity features and transcriptomic interpretation, is relevant to the group's treatment-prediction and heterogeneity interests. It uses radiology rather than H&E pathology, and the external AUC of 0.78 is modest, so it is background reading rather than a must-read.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals",
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study"
+      ]
+    },
+    {
+      "pmid": "43079536",
+      "title": "Epigenome-wide DNA methylation and genome-wide genotyping in participants entered on NSABP P-1 and P-2 breast cancer prevention trials.",
+      "journal": "Breast Cancer Res",
+      "pub_date": "2026 Aug 14",
+      "authors": [
+        "Ingle JN",
+        "Kalari KR",
+        "Thompson KJ",
+        "Hentz RC",
+        "Robertson KD",
+        "Hlady RA"
+      ],
+      "author_count": 12,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43079536/",
+      "doi": "10.1186/s13058-026-02372-y",
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "DNA Methylation*",
+        "Breast Neoplasms*",
+        "Polymorphism, Single Nucleotide",
+        "Case-Control Studies",
+        "Genetic Risk Score",
+        "Middle Aged",
+        "Genome-Wide Association Study",
+        "Genotype",
+        "Selective Estrogen Receptor Modulators*",
+        "Epigenome*",
+        "CpG Islands",
+        "Epigenesis, Genetic*",
+        "Biomarkers, Tumor",
+        "Aged",
+        "Genetic Predisposition to Disease",
+        "Adult"
+      ],
+      "relevance_score": 2,
+      "category": "Biomarkers & molecular diagnostics",
+      "category_key": "biomarkers",
+      "ki_jl_level": 2,
+      "why_relevant": "This large case-control study of germline blood DNA methylation and SNPs in SERM prevention trials is a biomarker study, but its predictive performance is poor (AUC 0.52-0.59), it uses germline rather than tumor tissue, and it has no pathology, AI or patient-derived model component, so it is only loosely related to the group's focus on tumor biology and treatment prediction.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43079220",
+      "title": "Five-Year Survival and Its Determinants Among Women With Breast Cancer in the Algerian Wilaya of Batna: A Population-Based Cancer Registry Study.",
+      "journal": "Int J Cancer",
+      "pub_date": "2026 Nov 24",
+      "authors": [
+        "Nourani I",
+        "Beichi F",
+        "Benbrahim W",
+        "Boucheron P",
+        "McCormack V",
+        "Deltour I"
+      ],
+      "author_count": 7,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43079220/",
+      "doi": "10.1002/ijc.70820",
+      "mesh_terms": [],
+      "relevance_score": 1,
+      "category": "Clinical research",
+      "category_key": "clinical",
+      "ki_jl_level": 2,
+      "why_relevant": "A registry-based survival study from Algeria focused on stage and treatment access, with no pathology, biomarker, AI, heterogeneity or tumor-model component, so it only marginally touches the group's research.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43078951",
+      "title": "KAT6 acetyltransferases as emerging therapeutic targets in cancer.",
+      "journal": "NPJ Precis Oncol",
+      "pub_date": "2026 Aug 10",
+      "authors": [
+        "Simpkins C",
+        "Vasan N",
+        "Tao J",
+        "Toska E"
+      ],
+      "author_count": 4,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43078951/",
+      "doi": "10.1038/s41698-026-01636-2",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Treatment resistance & response prediction",
+      "category_key": "resistance",
+      "ki_jl_level": 1,
+      "why_relevant": "This review of KAT6A/B inhibition, including early clinical data in ER-positive breast cancer, is useful background on a new endocrine-resistance-related therapeutic axis and its biomarker and combination strategies, but it is a narrative review with no primary data, pathology or heterogeneity component.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "pmid": "43078842",
+      "title": "Spatial organization of the tumor-immune microenvironment in ER-positive breast cancer with treatment remodeling and associated clinical responses.",
+      "journal": "NPJ Breast Cancer",
+      "pub_date": "2026 Aug 10",
+      "authors": [
+        "Dahle MA",
+        "Førde JL",
+        "Egeland EV",
+        "Creason AL",
+        "Watson C",
+        "Garred Ø"
+      ],
+      "author_count": 11,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43078842/",
+      "doi": "10.1038/s41523-026-01025-9",
+      "mesh_terms": [],
+      "relevance_score": 4,
+      "category": "Tumor heterogeneity & metastasis",
+      "category_key": "heterogeneity",
+      "ki_jl_level": 1,
+      "why_relevant": "Spatial single-cell proteomics on paired pre-, on- and post-treatment ER-positive breast tumours links immune spatial organisation to neoadjuvant response, which fits the group's interest in spatial heterogeneity and treatment-response prediction beyond routine IHC, although the cohort appears small and is in a level 1 journal.",
+      "deep_analysis": {
+        "central_finding": "In ER-positive breast cancer treated with neoadjuvant chemotherapy with or without bevacizumab, adding bevacizumab amplified chemotherapy-associated proteomic changes and shifted the immune contexture from suppressive to supportive, and responders and non-responders differed in spatial immune organisation, with colocalization of M1-like macrophages with epithelial cells and of CD44highPD-1high CD8+ T-cells characterising responders.",
+        "design_and_data": "Bulk proteomic profiling of ER-positive tumours pre-, on- and post-treatment under neoadjuvant chemotherapy with or without bevacizumab, plus spatial single-cell proteomics (cell phenotypes, locations, activation states) on a subset of tumours pre- and on-treatment.",
+        "limitation": "Spatial single-cell profiling was done only on a subset of tumours, so the cohort for the responder versus non-responder spatial comparisons is small, and no independent validation cohort is described in the abstract."
+      },
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43078345",
+      "title": "Field-of-View Impact on Multiclass Tissue Segmentation: Systematic Analysis Across Structure Sizes and Multiple Cancer Types.",
+      "journal": "Lab Invest",
+      "pub_date": "2026 Nov 24",
+      "authors": [
+        "Jo D",
+        "Lee J",
+        "Lee SY",
+        "Kim BH",
+        "Kim H",
+        "Yoon BC"
+      ],
+      "author_count": 7,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43078345/",
+      "doi": "10.1016/j.labinv.2026.106180",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Digital pathology & AI",
+      "category_key": "digital_pathology",
+      "ki_jl_level": 1,
+      "why_relevant": "A systematic analysis of field-of-view choice for patch-based segmentation of tissue classes and TILs on breast cancer H&E slides, with cross-cancer validation, gives practical design guidance for the group's AI pathology pipelines, but it is a methodological study with modest Dice scores, a small dataset and no clinical endpoint.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals",
+        "computational_pathology",
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43077437",
+      "title": "EPIK-B3: A phase 3 randomized trial of alpelisib and nab-paclitaxel in patients with advanced triple-negative breast cancer with PIK3CA mutation or PTEN loss.",
+      "journal": "Clin Cancer Res",
+      "pub_date": "2026 Nov 24",
+      "authors": [
+        "Sharma P",
+        "Lu YS",
+        "Yardley DA",
+        "Yusof MM",
+        "Xu B",
+        "Gumus M"
+      ],
+      "author_count": 27,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43077437/",
+      "doi": "10.1158/1078-0432.CCR-26-1388",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Treatment resistance & response prediction",
+      "category_key": "resistance",
+      "ki_jl_level": 3,
+      "why_relevant": "A negative biomarker-selected phase 3 trial (PIK3CA mutation or PTEN loss in TNBC) shows the limits of predictive genomic/IHC markers for treatment response, with a prognostic ctDNA readout, but it is a clinical trial with early termination and no pathology, AI or model component, so it is background reading for the group.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43076040",
+      "title": "From subjects to collaborators: a historical review of patient partnership in oncology research.",
+      "journal": "J Natl Cancer Inst",
+      "pub_date": "2026 Nov 24",
+      "authors": [
+        "Kaorey NN",
+        "MacInnis C",
+        "Burnier JV"
+      ],
+      "author_count": 3,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43076040/",
+      "doi": "10.1093/jnci/djag460",
+      "mesh_terms": [],
+      "relevance_score": 1,
+      "category": "Other",
+      "category_key": "other",
+      "ki_jl_level": 2,
+      "why_relevant": "A historical review of patient partnership in oncology research that touches breast cancer advocacy only as an example and has no connection to digital pathology, biomarkers, heterogeneity, resistance or patient-derived models.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43074061",
+      "title": "FastCNV: fast and accurate copy number variation prediction from high-definition spatial transcriptomics and scRNA-seq data.",
+      "journal": "Genome Med",
+      "pub_date": "2026 Aug 29",
+      "authors": [
+        "Cabrejas G",
+        "Sroussi M",
+        "Croizer H",
+        "Cazelles A",
+        "Salaün N",
+        "Jerman L"
+      ],
+      "author_count": 11,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43074061/",
+      "doi": "10.1186/s13073-026-01731-w",
+      "mesh_terms": [
+        "Humans",
+        "DNA Copy Number Variations*",
+        "Spatial Transcriptomics",
+        "Software*",
+        "Single-Cell Gene Expression Analysis",
+        "RNA-Seq*",
+        "Single-Cell Analysis",
+        "Cell Line, Tumor"
+      ],
+      "relevance_score": 4,
+      "category": "Tumor heterogeneity & metastasis",
+      "category_key": "heterogeneity",
+      "ki_jl_level": 2,
+      "why_relevant": "FastCNV is a validated methods tool (117 cell lines with matched WES) that infers CNVs and clonal trees from Visium HD spatial transcriptomics and scRNA-seq, and in breast cancer it links subclones to histology. This fits the group's work on intratumoral spatial heterogeneity and clonal architecture and could be combined with H&E-based analysis.",
+      "deep_analysis": {
+        "central_finding": "The R package fastCNV infers copy number variations and builds clonal trees from Visium HD spatial transcriptomics and scRNA-seq data faster, with less memory and with higher concordance to WES-derived CNVs (median correlation >0.75) than existing methods such as inferCNV, and in Visium HD breast cancer data it identifies subclones tied to distinct histologies.",
+        "design_and_data": "Methods development and benchmarking on 117 cancer cell line samples with matched scRNA-seq and bulk WES, compared against other CNV callers, followed by application to Visium HD breast cancer spatial transcriptomics data.",
+        "limitation": "Accuracy was validated only on cell lines with bulk WES as ground truth, while the breast cancer Visium HD application, where the histology-linked subclones were identified, has no reported orthogonal genomic validation."
+      },
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals",
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43073382",
+      "title": "\"Molecular divergence shapes lung- and liver-preferential metastasis in HER2-positive breast cancer\".",
+      "journal": "NPJ Breast Cancer",
+      "pub_date": "2026 Aug 08",
+      "authors": [
+        "Al-Zubeidy B",
+        "Gonzalez E",
+        "Baugh A",
+        "Dela Cruz M",
+        "Park C",
+        "Jacobo M"
+      ],
+      "author_count": 9,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43073382/",
+      "doi": "10.1038/s41523-026-01016-w",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Tumor heterogeneity & metastasis",
+      "category_key": "heterogeneity",
+      "ki_jl_level": 1,
+      "why_relevant": "It characterizes organ-preferential (lung vs liver) metastasis in HER2+ breast cancer with new murine models and validates the molecular programs in the MET500 and AURORA patient cohorts, which touches on metastatic biology and preclinical models; however, it uses mouse cell-line models rather than patient-derived material, and it has no pathology or AI component.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43073283",
+      "title": "Pathologic complete response to neoadjuvant targeted therapy in locally advanced invasive lobular breast cancer.",
+      "journal": "NPJ Precis Oncol",
+      "pub_date": "2026 Aug 08",
+      "authors": [
+        "Aziz N",
+        "Makhkamov S",
+        "Desouki MM",
+        "Kumar P",
+        "Kabraji S"
+      ],
+      "author_count": 5,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43073283/",
+      "doi": "10.1038/s41698-026-01647-z",
+      "mesh_terms": [],
+      "relevance_score": 2,
+      "category": "Treatment resistance & response prediction",
+      "category_key": "resistance",
+      "ki_jl_level": 1,
+      "why_relevant": "Single case report of pCR to chemotherapy-free dual HER2 blockade plus letrozole in HER2+/ER+ lobular carcinoma that touches on biomarkers of treatment response, but it has no systematic data, validation, or pathology/AI analysis.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_journals"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43110605",
+      "title": "Integrative multiomic analysis of tumour and adjacent liver tissue to predict early hepatocellular carcinoma recurrence.",
+      "journal": "EBioMedicine",
+      "pub_date": "2026 Nov 30",
+      "authors": [
+        "Molina MA",
+        "Zenlander R",
+        "Gilg S",
+        "Salter H",
+        "Stål P",
+        "Hagey DW"
+      ],
+      "author_count": 6,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110605/",
+      "doi": "10.1016/j.ebiom.2026.106583",
+      "mesh_terms": [],
+      "relevance_score": 2,
+      "category": "Biomarkers & molecular diagnostics",
+      "category_key": "biomarkers",
+      "ki_jl_level": 2,
+      "why_relevant": "This is an HCC study (not breast cancer) of bulk mRNA/miRNA multiomic recurrence prediction in a small cohort of 76 patients with only partial TCGA validation and no histopathology or image analysis. Its observation that tumour-derived signals are heterogeneous and poorly reproducible while adjacent tissue is more robust is only tangentially relevant to the group's heterogeneity and risk-assessment questions.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "computational_pathology"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43108165",
+      "title": "Inferring tumor dependency maps from histopathology through imputed transcriptomics.",
+      "journal": "NPJ Precis Oncol",
+      "pub_date": "2026 Aug 18",
+      "authors": [
+        "Li J",
+        "Ren Y",
+        "Feng X",
+        "Du X",
+        "Hu H",
+        "Yu W"
+      ],
+      "author_count": 8,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108165/",
+      "doi": "10.1038/s41698-026-01655-z",
+      "mesh_terms": [],
+      "relevance_score": 4,
+      "category": "Digital pathology & AI",
+      "category_key": "digital_pathology",
+      "ki_jl_level": 1,
+      "why_relevant": "A deep learning framework that infers transcriptomic states from routine H&E WSIs and maps them to cell-line gene dependencies to generate tumor vulnerability landscapes. It is closely aligned with the group's interest in AI-based prediction of tumor biology and treatment response beyond routine IHC, and it offers spatial histologic interpretation, though the abstract reports no breast-specific or independent clinical validation and the journal is level 1.",
+      "deep_analysis": {
+        "central_finding": "A two-stage deep learning framework imputes transcriptomic states from routine H&E whole-slide images and maps them onto cell-line gene dependency models to produce tumor dependency landscapes, linking inferred vulnerabilities to known molecular drivers and spatially localized histologic regions.",
+        "design_and_data": "A weakly supervised WSI-to-transcriptome model is combined with a transcriptome-to-dependency mapping learned from cancer cell-line dependency data, applied to tumor WSIs without additional molecular or functional assays; the abstract gives no cohort sizes, tumor types or validation cohorts.",
+        "limitation": "Tumor dependencies are inferred indirectly, by transferring cell-line dependency knowledge through imputed rather than measured transcriptomes, and the abstract reports no experimental or independent clinical validation, so the predicted vulnerabilities remain hypothesis-generating."
+      },
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "computational_pathology"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43098867",
+      "title": "Artificial intelligence as a precision diagnostic tool in gastrointestinal pathology.",
+      "journal": "Histopathology",
+      "pub_date": "2026 Nov 26",
+      "authors": [
+        "Pocha K",
+        "Reitsam NG",
+        "Kather JN",
+        "Koelzer VH"
+      ],
+      "author_count": 4,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098867/",
+      "doi": "10.1111/his.70319",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Digital pathology & AI",
+      "category_key": "digital_pathology",
+      "ki_jl_level": 1,
+      "why_relevant": "A review of AI readiness and clinical implementation in gastrointestinal pathology, not breast cancer, but its overview of validation gaps, commercial and regulatory-approved tools and routine-diagnostic implementation is useful background for the group's clinical-grade AI work on H&E slides.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "computational_pathology"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "pmid": "43097961",
+      "title": "Clinical and AI-derived digital pathology features of invasive lobular and ductal carcinoma for predicting 5-year recurrence or metastasis.",
+      "journal": "Breast",
+      "pub_date": "2026 Nov 19",
+      "authors": [
+        "Cao SW",
+        "Wang XY",
+        "Zhang HY",
+        "Sui XY",
+        "Wang ZQ",
+        "Zhang Y"
+      ],
+      "author_count": 11,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43097961/",
+      "doi": "10.1016/j.breast.2026.104964",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Digital pathology & AI",
+      "category_key": "digital_pathology",
+      "ki_jl_level": 1,
+      "why_relevant": "It applies AI-derived H&E features (nuclear morphology, spatial organization) to ILC vs IDC recurrence risk and includes a few matched primary-metastasis pairs, which fits the group's interests, but the prognostic model is exploratory (81 training and 34 test patients, internal testing only, wide CIs), so it is worth skimming rather than a priority read.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "computational_pathology"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43086387",
+      "title": "Beyond expertise: exploring behavioral personas in AI-assisted rare renal cancer diagnosis.",
+      "journal": "NPJ Digit Med",
+      "pub_date": "2026 Aug 13",
+      "authors": [
+        "Park C",
+        "Lee YI",
+        "Seo J",
+        "Park JM",
+        "Yoon SY",
+        "Ahn B"
+      ],
+      "author_count": 8,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43086387/",
+      "doi": "10.1038/s41746-026-03134-y",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Digital pathology & AI",
+      "category_key": "digital_pathology",
+      "ki_jl_level": 1,
+      "why_relevant": "Not about breast cancer, but this reader study of an H&E deep learning aid, with metrics for human-AI reliance and overreliance, is useful background for implementing clinical-grade AI tools in diagnostics; the 21 readers and 30 cases are few, and the findings are preliminary.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "computational_pathology"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43078952",
+      "title": "Sequential question answering AI for hierarchical gastric pathology diagnosis.",
+      "journal": "NPJ Digit Med",
+      "pub_date": "2026 Aug 10",
+      "authors": [
+        "Quoc KN",
+        "Song J",
+        "Lee C",
+        "Jung SW",
+        "Yim K",
+        "Chong Y"
+      ],
+      "author_count": 7,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43078952/",
+      "doi": "10.1038/s41746-026-03107-1",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Digital pathology & AI",
+      "category_key": "digital_pathology",
+      "ki_jl_level": 1,
+      "why_relevant": "A large-scale (23,072 WSIs) computational pathology methods paper on hierarchical, sequential diagnostic reasoning that outperforms MIL and foundation-model baselines; it is gastric rather than breast and has no biomarker or heterogeneity angle, but the conditional-task framework could inform clinical-grade AI design and benchmarking for the group.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "computational_pathology"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43078843",
+      "title": "Comparative analysis of end-to-end learning and foundation models for clinical-grade prostate pathology.",
+      "journal": "Nat Commun",
+      "pub_date": "2026 Oct 26",
+      "authors": [
+        "Mulliqi N",
+        "Blilie A",
+        "Ji X",
+        "Szolnoky K",
+        "Olsson H",
+        "Boman SE"
+      ],
+      "author_count": 31,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43078843/",
+      "doi": "10.1038/s41467-026-78996-7",
+      "mesh_terms": [
+        "Male",
+        "Humans",
+        "Prostatic Neoplasms*",
+        "Prostate*",
+        "Neoplasm Grading",
+        "Biopsy"
+      ],
+      "relevance_score": 4,
+      "category": "Digital pathology & AI",
+      "category_key": "digital_pathology",
+      "ki_jl_level": 3,
+      "why_relevant": "Although it concerns prostate rather than breast cancer, this large multi-site study (100,000+ biopsies, 15 sites) compares task-specific models with foundation models (UNI, Virchow2) for clinical-grade H&E grading, which directly informs the group's choices when building and validating clinical-grade AI tools.",
+      "deep_analysis": {
+        "central_finding": "With sufficient labeled training data, task-specific end-to-end models match or sometimes outperform foundation models (UNI, Virchow2) for prostate biopsy Gleason/ISUP grading, while foundation models help mainly in data-scarce settings and use up to 35 times more energy.",
+        "design_and_data": "Retrospective multi-site comparison of task-specific and foundation-model-based (UNI, Virchow2) H&E grading models trained on over 100,000 prostate biopsies from 6268 patients across 15 sites, evaluated on internal and external cohorts at varying training set sizes using quadratic Cohen's kappa against pathologists' grading, plus analyses of misgrading, challenging morphologies, technical variability and energy consumption.",
+        "limitation": "The study is limited to prostate biopsy grading with two foundation models, using pathologist grading as the reference standard, so the findings may not generalize to other organs, tasks or foundation models, and external performance was slightly lower than internal (kappa 0.85-0.87 vs 0.91)."
+      },
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "computational_pathology"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Comparative Study"
+      ]
+    },
+    {
+      "pmid": "43073417",
+      "title": "Radiological and pathological integration predicts the efficacy of bevacizumab with chemotherapy in colorectal cancer liver metastases.",
+      "journal": "NPJ Precis Oncol",
+      "pub_date": "2026 Aug 07",
+      "authors": [
+        "Li Y",
+        "Huang G",
+        "Wang Y",
+        "Zhou Z",
+        "Chen J",
+        "Fu B"
+      ],
+      "author_count": 16,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43073417/",
+      "doi": "10.1038/s41698-026-01639-z",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Digital pathology & AI",
+      "category_key": "digital_pathology",
+      "ki_jl_level": 1,
+      "why_relevant": "Not breast cancer, but it combines deep-learning computational pathology with radiomics and transcriptomic and single-cell validation to predict treatment response and explain resistance (inflammatory CAFs), which is a methodological parallel to the group's AI-on-H&E and resistance work, though the cohorts are small and the setting is colorectal liver metastases.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "computational_pathology"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43073313",
+      "title": "A multi-class gastric biopsy artificial intelligence model developed from whole slide histopathological images.",
+      "journal": "NPJ Digit Med",
+      "pub_date": "2026 Aug 08",
+      "authors": [
+        "Chen JN",
+        "Zhao C",
+        "Chen H",
+        "Gu JX",
+        "Yao QY",
+        "Chen R"
+      ],
+      "author_count": 28,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43073313/",
+      "doi": "10.1038/s41746-026-03102-6",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Digital pathology & AI",
+      "category_key": "digital_pathology",
+      "ki_jl_level": 1,
+      "why_relevant": "A large, well-validated AI model on H&E whole-slide images, with multicenter, external and prospective validation and a pathologist-assistance study, is a useful methodological and implementation reference for the group's clinical-grade AI work, but it concerns gastric biopsies rather than breast cancer.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "computational_pathology"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43110976",
+      "title": "A lightweight attention-aided CNN model with multi-level feature fusion for breast cancer classification using histopathological images.",
+      "journal": "Cancer Treat Res Commun",
+      "pub_date": "2026 Nov 13",
+      "authors": [
+        "Soren P",
+        "Maity G",
+        "Shaw A",
+        "Kundu M",
+        "Mirjalili S",
+        "Sarkar R"
+      ],
+      "author_count": 6,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110976/",
+      "doi": "10.1016/j.ctarc.2026.101519",
+      "mesh_terms": [],
+      "relevance_score": 2,
+      "category": "Digital pathology & AI",
+      "category_key": "digital_pathology",
+      "ki_jl_level": 1,
+      "why_relevant": "It is a deep-learning classifier for breast histopathology, but it only does benign/malignant classification on small public datasets (BreakHis, BACH) with no clinical validation or link to biomarkers, heterogeneity or treatment response, so it adds little beyond what the group's clinical-grade AI work already covers.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43108032",
+      "title": "Smart nanomedicines for triple-negative breast cancer immunotherapy: therapeutic strategies and translational progress.",
+      "journal": "J Biomed Sci",
+      "pub_date": "2026 Nov 30",
+      "authors": [
+        "Luo WL",
+        "Lai YH",
+        "Xiao R",
+        "Tian SC",
+        "Hu YS",
+        "Xu SD"
+      ],
+      "author_count": 8,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108032/",
+      "doi": "10.1186/s12929-026-01299-y",
+      "mesh_terms": [
+        "Triple Negative Breast Neoplasms*",
+        "Humans",
+        "Immunotherapy*",
+        "Nanomedicine*",
+        "Female",
+        "Nanoparticles",
+        "Tumor Microenvironment",
+        "Animals"
+      ],
+      "relevance_score": 2,
+      "category": "Treatment resistance & response prediction",
+      "category_key": "resistance",
+      "ki_jl_level": 1,
+      "why_relevant": "A review of nanomedicine-based immunotherapy strategies for TNBC that only touches on immunotherapy resistance and tumor heterogeneity, with no pathology, AI, biomarker or patient-derived model component, so it is of limited relevance to the group.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "pmid": "43105308",
+      "title": "Single-Cell Transcriptomic Profiling Identifies TBC1D24-Associated Stem-Like Malignant Cells Linked to Immune Remodeling in Triple-Negative Breast Cancer.",
+      "journal": "Breast Cancer (Dove Med Press)",
+      "pub_date": "2026",
+      "authors": [
+        "Zhang Q",
+        "He M",
+        "Yin J",
+        "Guo Y",
+        "Xu S",
+        "Wang Y"
+      ],
+      "author_count": 9,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43105308/",
+      "doi": "10.2147/BCTT.S647007",
+      "mesh_terms": [],
+      "relevance_score": 2,
+      "category": "Tumor heterogeneity & metastasis",
+      "category_key": "heterogeneity",
+      "ki_jl_level": 1,
+      "why_relevant": "It addresses malignant-cell heterogeneity and stemness in TNBC with single-cell data, but it relies mainly on public datasets (GSE, TCGA), has a small scRNA-seq cohort (16 patients), and has no independent validation in patient material or digital pathology link, so its relevance to the group is limited.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43103247",
+      "title": "Development of a machine learning model for prognosis of second primary lung cancer in breast cancer survivors: a population-based study.",
+      "journal": "Int J Med Inform",
+      "pub_date": "2026 Nov 24",
+      "authors": [
+        "Jia Y",
+        "Feng C",
+        "Feng Z",
+        "Liu Y",
+        "Wang W",
+        "Wu H"
+      ],
+      "author_count": 11,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103247/",
+      "doi": "10.1016/j.ijmedinf.2026.106828",
+      "mesh_terms": [],
+      "relevance_score": 1,
+      "category": "Clinical research",
+      "category_key": "clinical",
+      "ki_jl_level": 1,
+      "why_relevant": "A SEER registry-based machine learning survival model for second primary lung cancer in breast cancer survivors, using only clinical variables with no pathology, biomarker, imaging or tumor-biology component, so it only marginally touches the group's research areas.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43103127",
+      "title": "Associations Between the 21-Gene Oncotype DX Recurrence Score, Ki67, and Race in Early Breast Cancer: An Analysis of the National Cancer Database.",
+      "journal": "Clin Breast Cancer",
+      "pub_date": "2026 Nov 27",
+      "authors": [
+        "Krishnamurthy N",
+        "Kwon D",
+        "Van Hyfte G",
+        "Sparano J",
+        "Tiersten A",
+        "Patel R"
+      ],
+      "author_count": 6,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103127/",
+      "doi": "10.1016/j.clbc.2026.11.001",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Biomarkers & molecular diagnostics",
+      "category_key": "biomarkers",
+      "ki_jl_level": 1,
+      "why_relevant": "Compares Oncotype DX recurrence score with Ki67 concordance across racial groups in a large NCDB cohort, which touches the group's interest in going beyond routine IHC biomarkers (Ki67) and in gene-expression risk assessment, but it is a registry analysis with no new methodology, pathology, or mechanistic component.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43102936",
+      "title": "Drug candidate CT7-1 promotes antitumor immunity by targeting SETMAR to activate cGAS-STING-IFN signaling in breast cancer.",
+      "journal": "Sci Adv",
+      "pub_date": "2026 Nov 27",
+      "authors": [
+        "Chen J",
+        "Ji K",
+        "Chen D",
+        "Pan W",
+        "Liu C",
+        "Liu M"
+      ],
+      "author_count": 11,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43102936/",
+      "doi": "10.1126/sciadv.aei3606",
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Animals",
+        "Breast Neoplasms*",
+        "Mice",
+        "cGAS-STING Signaling Pathway",
+        "Phenols",
+        "Nucleotidyltransferases*",
+        "Signal Transduction*",
+        "Biphenyl Compounds*",
+        "Cyclic Guanosine Monophosphate-Adenosine Monophosphate Synthase",
+        "Membrane Proteins*",
+        "Antineoplastic Agents*",
+        "Interferons*",
+        "Cell Line, Tumor",
+        "STING Protein",
+        "Allyl Compounds",
+        "Lignans*",
+        "Tumor Microenvironment",
+        "Xenograft Model Antitumor Assays"
+      ],
+      "relevance_score": 3,
+      "category": "Patient-derived tumor models",
+      "category_key": "models",
+      "ki_jl_level": 3,
+      "why_relevant": "A preclinical drug-discovery study in breast cancer that uses patient-derived organoids across molecular subtypes for drug testing and links SETMAR expression to prognosis and immunotherapy response in TNBC. The organoid work is relevant to the group's models area, but the focus is on medicinal chemistry and mechanism (cGAS-STING), with no pathology or heterogeneity angle and limited patient-material validation.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43085048",
+      "title": "Triple-Negative Breast Cancer Heterogeneity: Extracellular Matrix, Immune Evasion, and Therapeutic Resistance Landscape.",
+      "journal": "Clin Breast Cancer",
+      "pub_date": "2026 Oct 31",
+      "authors": [
+        "Vieira-Costa MC",
+        "Teodoro Júnior L",
+        "Sogayar MC"
+      ],
+      "author_count": 3,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085048/",
+      "doi": "10.1016/j.clbc.2026.10.016",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Tumor heterogeneity & metastasis",
+      "category_key": "heterogeneity",
+      "ki_jl_level": 1,
+      "why_relevant": "A narrative review on TNBC heterogeneity, ECM/stroma-immune interactions and therapeutic resistance that gives useful background for the group's heterogeneity and resistance themes, but it presents no new data, methods or validation.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "pmid": "43084618",
+      "title": "Systematic clustering alignment and feature characterization for single-cell omics using ACE-OF-Clust.",
+      "journal": "PLoS Comput Biol",
+      "pub_date": "2026 Nov 25",
+      "authors": [
+        "Liu X",
+        "Singh R",
+        "Ramachandran S"
+      ],
+      "author_count": 3,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43084618/",
+      "doi": "10.1371/journal.pcbi.1014944",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Tumor heterogeneity & metastasis",
+      "category_key": "heterogeneity",
+      "ki_jl_level": 2,
+      "why_relevant": "A general single-cell and spatial transcriptomics clustering-alignment tool, demonstrated partly on breast cancer ST data, that could help with heterogeneity analyses, but it is a methods paper with no clinical or pathology validation and no direct treatment-response focus.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43084596",
+      "title": "A discovery of emergent drivers pipeline uncovers parameter hierarchies in spatiotemporal agent-based tumor models.",
+      "journal": "PLoS Comput Biol",
+      "pub_date": "2026 Nov 25",
+      "authors": [
+        "Chiu PH",
+        "Evarts JI",
+        "Cain JY",
+        "Bagheri N"
+      ],
+      "author_count": 4,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43084596/",
+      "doi": "10.1371/journal.pcbi.1014995",
+      "mesh_terms": [],
+      "relevance_score": 2,
+      "category": "Tumor heterogeneity & metastasis",
+      "category_key": "heterogeneity",
+      "ki_jl_level": 2,
+      "why_relevant": "A computational agent-based modelling and parameter-inference methods paper on drivers of tumor heterogeneity, applied to breast cancer data. It has no patient pathology material, no experimental validation and no direct link to H&E, biomarker or drug-response workflows, so it is only conceptually adjacent to the group's heterogeneity work.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43084069",
+      "title": "Performance of a mammography-based deep learning risk model across breast cancer tumor phenotypes.",
+      "journal": "Eur Radiol",
+      "pub_date": "2026 Nov 25",
+      "authors": [
+        "Albasha H",
+        "Mercaldo SF",
+        "Carney M",
+        "Carney A",
+        "Lehman CD",
+        "Lamb LR"
+      ],
+      "author_count": 6,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43084069/",
+      "doi": "10.1007/s00330-026-13079-1",
+      "mesh_terms": [],
+      "relevance_score": 2,
+      "category": "Other",
+      "category_key": "other",
+      "ki_jl_level": 2,
+      "why_relevant": "A large multisite validation of a mammography deep learning risk model (Mirai) across tumor phenotypes; the cohort is robust, but it is radiology and screening-based, not histopathology or tumor biology, so it only touches the group's AI and biomarker interests.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43084061",
+      "title": "Independent evaluation of eight deep learning breast cancer detection algorithms as a second reader and for triage in a UK breast screening cohort.",
+      "journal": "Eur Radiol",
+      "pub_date": "2026 Nov 25",
+      "authors": [
+        "Rothwell J",
+        "Hickman SE",
+        "Payne NR",
+        "Kaggie JD",
+        "Black RT",
+        "Huang Y"
+      ],
+      "author_count": 9,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43084061/",
+      "doi": "10.1007/s00330-026-12997-4",
+      "mesh_terms": [],
+      "relevance_score": 2,
+      "category": "Clinical research",
+      "category_key": "clinical",
+      "ki_jl_level": 2,
+      "why_relevant": "A well-conducted independent benchmark of commercial deep learning algorithms for mammography screening, but it concerns radiology rather than histopathology, biomarkers or tumor biology, so it is mainly useful as a parallel for how to validate clinical-grade AI tools.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43083843",
+      "title": "Prognostic Significance of Tertiary Lymphoid Structures in Invasive Breast Cancer.",
+      "journal": "Cancer Epidemiol Biomarkers Prev",
+      "pub_date": "2026 Nov 25",
+      "authors": [
+        "Cozzo AJ",
+        "Van Alsten SC",
+        "Olsson LT",
+        "Wang Q",
+        "Kirk EL",
+        "Calhoun BC"
+      ],
+      "author_count": 9,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43083843/",
+      "doi": "10.1158/1055-9965.EPI-26-0415",
+      "mesh_terms": [],
+      "relevance_score": 4,
+      "category": "Biomarkers & molecular diagnostics",
+      "category_key": "biomarkers",
+      "ki_jl_level": 2,
+      "why_relevant": "Large breast cancer cohort (n=1,703) combining H&E whole-slide TLS annotation with an RNA-based classifier, with holdout validation and an independent I-SPY2 neoadjuvant cohort (n=985) linking TLS to prognosis and pCR, directly relevant to improving risk and treatment-response prediction beyond routine IHC, although the TLS assessment is manual rather than AI-based.",
+      "deep_analysis": {
+        "central_finding": "Mature tertiary lymphoid structures (mTLS), assessed histologically and by an RNA-based classifier, were associated with improved progression-free survival in HR-negative, HER2-positive and triple-negative breast cancer, and RNA-based mTLS class was associated with higher pCR odds in the I-SPY2 cohort, remaining significant after treatment-arm adjustment only in HER2-positive tumors.",
+        "design_and_data": "Retrospective analysis of 1,703 tumors from the Carolina Breast Cancer Study, using H&E whole-slide TLS annotation (training n=842) and bulk RNA profiling to build an RNA-based TLS classifier tested in a holdout set (n=861), with PFS modeled by Cox regression and an independent I-SPY2 neoadjuvant cohort (n=985) analyzed for pCR by logistic regression adjusted for treatment arm.",
+        "limitation": "Subgroup associations (e.g., histologic mTLS in HR-negative disease, HR=0.41, 95% CI 0.17-0.96) have wide confidence intervals, and the pCR association in HR-negative disease did not remain significant after treatment-arm adjustment, so the predictive findings are limited to HER2-positive disease and need prospective evaluation."
+      },
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43078922",
+      "title": "CDK12/13 inhibition by CTX-439 creates a targetable BCL-2/BCL-xL dependency.",
+      "journal": "EMBO Mol Med",
+      "pub_date": "2026 Nov 24",
+      "authors": [
+        "Yamakawa H",
+        "Khatab R",
+        "Mizutani A",
+        "Ebara S",
+        "Hirayama T",
+        "Tanaka S"
+      ],
+      "author_count": 21,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43078922/",
+      "doi": "10.1038/s44321-026-00549-8",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Treatment resistance & response prediction",
+      "category_key": "resistance",
+      "ki_jl_level": 3,
+      "why_relevant": "A preclinical drug-development study in a high-level journal that includes breast cancer PDX models and a CRISPRa screen identifying BCL-2/BCL-xL-mediated resistance, which touches the group's interests in resistance mechanisms and patient-derived models. It has no pathology, AI or patient-material validation component and is mainly a mechanistic drug-combination study.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43078580",
+      "title": "Stromal POSTN-FN1 axis orchestrates a structural barrier to drive immune exclusion in triple-negative breast cancer.",
+      "journal": "J Immunother Cancer",
+      "pub_date": "2026 Nov 24",
+      "authors": [
+        "Sun Y",
+        "Qian Y",
+        "Shang W",
+        "Ning H",
+        "Zhu X",
+        "Liu Y"
+      ],
+      "author_count": 10,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43078580/",
+      "doi": "10.1136/jitc-2026-016109",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Treatment resistance & response prediction",
+      "category_key": "resistance",
+      "ki_jl_level": 2,
+      "why_relevant": "It identifies a stromal POSTN-FN1 barrier behind immune exclusion and anti-PD-1 resistance in TNBC, using scRNA-seq and spatial transcriptomics with in vivo validation, which touches on the group's interests in spatial heterogeneity and resistance mechanisms. It is not a pathology-AI or patient-derived-model study, and the immunotherapy and stromal focus is adjacent to the group's core endocrine and anti-HER2 work.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43077277",
+      "title": "CAR-based cellular therapy against breast cancer: a translational roadmap for engineering and clinical development.",
+      "journal": "Oncoimmunology",
+      "pub_date": "2026 Dec 31",
+      "authors": [
+        "Martin-Quesada AI",
+        "Mulvey A",
+        "Martinez-Useros J",
+        "Santisteban Eslava M"
+      ],
+      "author_count": 4,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43077277/",
+      "doi": "10.1080/2162402X.2026.2766633",
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Breast Neoplasms*",
+        "Immunotherapy, Adoptive*",
+        "Animals",
+        "Tumor Microenvironment",
+        "Translational Research, Biomedical",
+        "Receptors, Chimeric Antigen*",
+        "Antigens, Neoplasm"
+      ],
+      "relevance_score": 2,
+      "category": "Other",
+      "category_key": "other",
+      "ki_jl_level": 1,
+      "why_relevant": "A narrative review of CAR-T/CAR-cell therapy in breast cancer that touches on antigen heterogeneity and quantitative target assessment, but it has no pathology, AI, or patient-derived model focus and is only tangential to the group's work on biomarkers and drug resistance.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "pmid": "43073439",
+      "title": "Characterization of GPR56/ADGRG1 as a target for antibody-drug conjugate therapy in triple-negative breast cancer.",
+      "journal": "BJC Rep",
+      "pub_date": "2026 Nov 23",
+      "authors": [
+        "Shyu YM",
+        "High PC",
+        "Godoy C",
+        "Cheng W",
+        "Cappellino MG",
+        "Blackburn TA"
+      ],
+      "author_count": 9,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43073439/",
+      "doi": "10.1038/s44276-026-00256-4",
+      "mesh_terms": [],
+      "relevance_score": 2,
+      "category": "Treatment resistance & response prediction",
+      "category_key": "resistance",
+      "ki_jl_level": 1,
+      "why_relevant": "A preclinical ADC target study in TNBC that uses public datasets and cell-line models, with no patient-material validation. It touches on ADC resistance and antigen heterogeneity, but it is only marginally connected to the group's pathology and patient-derived model focus.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43072947",
+      "title": "GATE-CRISPR: Dual-Terminal crRNA engineering for AND-gated Cas12a sensing.",
+      "journal": "Anal Chim Acta",
+      "pub_date": "2027 Jan 01",
+      "authors": [
+        "Fang Z",
+        "Liu H",
+        "Hu R",
+        "Wang L",
+        "Chen D"
+      ],
+      "author_count": 5,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43072947/",
+      "doi": "10.1016/j.aca.2026.346528",
+      "mesh_terms": [
+        "CRISPR-Cas Systems*",
+        "MicroRNAs*",
+        "Humans",
+        "CRISPR-Associated Proteins*",
+        "G-Quadruplexes",
+        "DNA-(Apurinic or Apyrimidinic Site) Lyase",
+        "Biosensing Techniques",
+        "Bacterial Proteins*",
+        "Endodeoxyribonucleases*"
+      ],
+      "relevance_score": 1,
+      "category": "Other",
+      "category_key": "other",
+      "ki_jl_level": 1,
+      "why_relevant": "This analytical-chemistry biosensor paper engineers an AND-gated Cas12a sensor for APE1 and miR-21 and tests it only on MCF-7 versus MCF-10A cell lines, so it has no pathology, patient-material, heterogeneity or treatment-response component and only mentions tumor heterogeneity as motivation.",
+      "deep_analysis": null,
+      "scored_at": "2026-11-30",
+      "found_by": [
+        "breast_focus"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
     {
       "pmid": "43070795",
       "title": "Clinical acquired resistance to mutant-selective PI3Kα inhibition.",
@@ -2129,7 +4368,13 @@
       "author_count": 3,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43070941/",
       "doi": "10.1021/acs.jcim.6c02416",
-      "mesh_terms": [],
+      "mesh_terms": [
+        "Antineoplastic Agents*",
+        "Humans",
+        "Spatial Transcriptomics",
+        "Transcriptome*",
+        "Drug Discovery*"
+      ],
       "relevance_score": 3,
       "category": "Tumor heterogeneity & metastasis",
       "category_key": "heterogeneity",
@@ -2437,7 +4682,8 @@
       ],
       "publication_types": [
         "Journal Article",
-        "Review"
+        "Review",
+        "Research Support, Non-U.S. Gov't"
       ]
     },
     {
@@ -3274,7 +5520,25 @@
       "author_count": 5,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43019708/",
       "doi": "10.1016/j.ejca.2026.118143",
-      "mesh_terms": [],
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Norway",
+        "Adult",
+        "Risk Factors",
+        "Neoplasms*",
+        "Middle Aged",
+        "Male",
+        "Age of Onset",
+        "Adolescent",
+        "Young Adult",
+        "Smoking",
+        "Incidence",
+        "Life Style",
+        "Sex Factors",
+        "Obesity",
+        "Exercise"
+      ],
       "relevance_score": 1,
       "category": "Clinical research",
       "category_key": "clinical",
@@ -5115,7 +7379,17 @@
       "author_count": 10,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43016319/",
       "doi": "10.1093/bioinformatics/btag829",
-      "mesh_terms": [],
+      "mesh_terms": [
+        "Deep Learning*",
+        "Spatial Transcriptomics",
+        "Humans",
+        "Breast Neoplasms",
+        "Gene Expression Profiling",
+        "Computational Biology*",
+        "Brain",
+        "Autoencoder",
+        "Animals"
+      ],
       "relevance_score": 3,
       "category": "Tumor heterogeneity & metastasis",
       "category_key": "heterogeneity",
@@ -6100,7 +8374,23 @@
       "author_count": 17,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42982016/",
       "doi": "10.1016/j.ejca.2026.117816",
-      "mesh_terms": [],
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Antibodies, Monoclonal, Humanized*",
+        "Neoadjuvant Therapy*",
+        "Antineoplastic Combined Chemotherapy Protocols*",
+        "Inflammatory Breast Neoplasms*",
+        "Erb-b2 Receptor Tyrosine Kinases",
+        "Middle Aged",
+        "Paclitaxel",
+        "Pathologic Complete Response",
+        "Adult",
+        "Cyclophosphamide",
+        "Prospective Studies",
+        "Epirubicin",
+        "Aged"
+      ],
       "relevance_score": 3,
       "category": "Treatment resistance & response prediction",
       "category_key": "resistance",
@@ -6112,7 +8402,10 @@
         "breast_journals"
       ],
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Clinical Trial, Phase II",
+        "Randomized Controlled Trial",
+        "Multicenter Study"
       ]
     },
     {
@@ -6778,7 +9071,17 @@
       "author_count": 20,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42970863/",
       "doi": "10.1016/j.ejca.2026.117808",
-      "mesh_terms": [],
+      "mesh_terms": [
+        "Humans",
+        "Cyclin-Dependent Kinase 4*",
+        "Breast Neoplasms*",
+        "Female",
+        "Cyclin-Dependent Kinase 6*",
+        "Protein Kinase Inhibitors*",
+        "Risk Assessment",
+        "Chemotherapy, Adjuvant",
+        "Neoplasm Staging"
+      ],
       "relevance_score": 3,
       "category": "Biomarkers & molecular diagnostics",
       "category_key": "biomarkers",
@@ -6790,7 +9093,8 @@
         "breast_journals"
       ],
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Review"
       ]
     },
     {
@@ -7650,7 +9954,18 @@
       "author_count": 11,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42972023/",
       "doi": "10.1038/s41388-026-04041-y",
-      "mesh_terms": [],
+      "mesh_terms": [
+        "Triple Negative Breast Neoplasms*",
+        "Humans",
+        "Animals",
+        "Female",
+        "Mice",
+        "Cytokines*",
+        "Xenograft Model Antitumor Assays",
+        "Drug Resistance, Neoplasm*",
+        "Gene Expression Regulation, Neoplastic",
+        "Tumor Microenvironment"
+      ],
       "relevance_score": 4,
       "category": "Treatment resistance & response prediction",
       "category_key": "resistance",
@@ -7867,7 +10182,23 @@
       "author_count": 29,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42967455/",
       "doi": "10.1016/j.ejca.2026.117809",
-      "mesh_terms": [],
+      "mesh_terms": [
+        "Adult",
+        "Aged",
+        "Female",
+        "Humans",
+        "Middle Aged",
+        "Breast Neoplasms*",
+        "Fluorodeoxyglucose F18*",
+        "Magnetic Resonance Imaging*",
+        "Multimodal Imaging",
+        "Neoplasm Staging",
+        "Patient Care Planning",
+        "Positron-Emission Tomography*",
+        "Prospective Studies",
+        "Radiopharmaceuticals",
+        "Clinical Trials as Topic"
+      ],
       "relevance_score": 2,
       "category": "Clinical research",
       "category_key": "clinical",
@@ -7879,7 +10210,8 @@
         "breast_journals"
       ],
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Observational Study"
       ]
     },
     {
@@ -8050,7 +10382,18 @@
       "author_count": 14,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42962412/",
       "doi": "10.1016/j.ejca.2026.117794",
-      "mesh_terms": [],
+      "mesh_terms": [
+        "Humans",
+        "Breast Neoplasms*",
+        "Female",
+        "Molecular Targeted Therapy*",
+        "Erb-b2 Receptor Tyrosine Kinases*",
+        "Signal Transduction",
+        "Antineoplastic Agents, Hormonal*",
+        "Receptors, Estrogen*",
+        "Receptors, Progesterone",
+        "Biomarkers, Tumor"
+      ],
       "relevance_score": 3,
       "category": "Treatment resistance & response prediction",
       "category_key": "resistance",
@@ -8646,7 +10989,23 @@
       "author_count": 43,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42933459/",
       "doi": "10.1016/S0140-6736(26)02096-9",
-      "mesh_terms": [],
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Breast Neoplasms*",
+        "Erb-b2 Receptor Tyrosine Kinases",
+        "China",
+        "Middle Aged",
+        "Aged",
+        "Adult",
+        "Camptothecin*",
+        "Deoxycytidine",
+        "Antineoplastic Combined Chemotherapy Protocols",
+        "Gemcitabine",
+        "Receptors, Estrogen",
+        "Receptors, Progesterone",
+        "Vinorelbine"
+      ],
       "relevance_score": 3,
       "category": "Clinical research",
       "category_key": "clinical",
@@ -8658,7 +11017,10 @@
         "breast_journals"
       ],
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase III",
+        "Multicenter Study"
       ]
     },
     {
@@ -8988,7 +11350,20 @@
       "author_count": 16,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42966031/",
       "doi": "10.1016/j.ejca.2026.117810",
-      "mesh_terms": [],
+      "mesh_terms": [
+        "Humans",
+        "Colonic Neoplasms*",
+        "Microsatellite Instability*",
+        "Lymphocytes, Tumor-Infiltrating*",
+        "Female",
+        "Male",
+        "Neoplasm Recurrence, Local*",
+        "Adenocarcinoma*",
+        "Prognosis",
+        "Middle Aged",
+        "Aged",
+        "Biomarkers, Tumor*"
+      ],
       "relevance_score": 3,
       "category": "Digital pathology & AI",
       "category_key": "digital_pathology",
@@ -11860,11 +14235,9 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42893682/",
       "doi": "10.1016/j.breast.2026.104921",
       "mesh_terms": [
-        "Humans",
-        "Breast Neoplasms*",
         "Female",
-        "Consensus",
-        "Practice Guidelines as Topic*"
+        "Humans",
+        "Breast Neoplasms*"
       ],
       "relevance_score": 1,
       "category": "Clinical research",
@@ -12994,7 +15367,17 @@
       "author_count": 2,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42892402/",
       "doi": "10.1016/j.mri.2026.110817",
-      "mesh_terms": [],
+      "mesh_terms": [
+        "Humans",
+        "Breast Neoplasms*",
+        "Female",
+        "Diffusion Magnetic Resonance Imaging*",
+        "Neoadjuvant Therapy*",
+        "Contrast Media",
+        "Breast",
+        "Dynamic Contrast Enhanced Magnetic Resonance Imaging",
+        "Elasticity Imaging Techniques"
+      ],
       "relevance_score": 2,
       "category": "Clinical research",
       "category_key": "clinical",
@@ -13048,15 +15431,15 @@
     }
   ],
   "regulatory_status": {
-    "checked_at": "2026-11-23T19:10:45+00:00",
+    "checked_at": "2026-11-30T20:07:56+00:00",
     "sources": {
       "fda": {
         "name": "Drugs@FDA (openFDA)",
-        "data_date": "2026-11-20"
+        "data_date": "2026-11-27"
       },
       "ema": {
         "name": "EMA, centralt godkända läkemedel",
-        "data_date": "2026-11-23"
+        "data_date": "2026-11-30"
       }
     },
     "substances": {}
